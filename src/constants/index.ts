@@ -124,10 +124,10 @@ const technologies: TTechnology[] = [
 const experiences: TExperience[] = [
   {
   title: "10th Standard",
-  companyName: "Your School Name",
+  companyName: "Modi School, Ishwariya",
   icon: Modischool, 
   iconBg: "#383E56",
-  date: "2016 - 2017",
+  date: "2019 - 2020",
   points: [
     "Completed 10th grade with Science and Mathematics as core subjects.",
     "Built a strong foundation in logical reasoning, problem-solving, and analytical thinking.",
@@ -135,10 +135,10 @@ const experiences: TExperience[] = [
 },
 {
   title: "12th Science",
-  companyName: "Your Higher Secondary School Name",
+  companyName: "Modi school, Ishwariya",
   icon: Modischool, 
   iconBg: "#E6DEDD",
-  date: "2018 - 2019",
+  date: "2021 - 2022",
   points: [
     "Completed 12th grade with a focus on Physics, Chemistry, and Mathematics (PCM).",
     "Developed interest in technology, programming, and engineering concepts.",
@@ -149,7 +149,7 @@ const experiences: TExperience[] = [
   companyName: "Charotar University of Science and Technology",
   icon: CHARUSAT, 
   iconBg: "#383E56",
-  date: "2019 - 2023",
+  date: "2022 - 2026",
   points: [
     "Studied core subjects including Data Structures, Algorithms, DBMS, Operating Systems, and Computer Networks.",
     "Built projects using web technologies such as React, Node.js, and MongoDB.",
